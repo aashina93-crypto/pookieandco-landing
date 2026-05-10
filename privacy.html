@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Pookie & Co</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --pink: #F2607A;
+    --dark: #1A1118;
+    --cream: #FDFAF6;
+    --muted: #8C7A88;
+    --border: rgba(242,96,122,0.12);
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+  }
+  body { font-family: var(--sans); background: var(--cream); color: var(--dark); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  nav { padding: 1.25rem 2rem; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); background: rgba(253,250,246,0.95); position: sticky; top: 0; backdrop-filter: blur(10px); }
+  .nav-logo { font-family: var(--serif); font-size: 1.2rem; color: var(--dark); text-decoration: none; }
+  .nav-logo span { color: var(--pink); font-style: italic; }
+  .back-link { font-size: 0.85rem; color: var(--muted); text-decoration: none; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+  .back-link:hover { color: var(--pink); }
+  .container { max-width: 760px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+  .page-label { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pink); font-weight: 500; margin-bottom: 1rem; }
+  h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3rem); font-weight: 400; color: var(--dark); margin-bottom: 0.75rem; letter-spacing: -0.02em; line-height: 1.2; }
+  .last-updated { font-size: 0.85rem; color: var(--muted); margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+  .intro { font-size: 1.05rem; color: var(--dark); line-height: 1.8; margin-bottom: 2.5rem; font-weight: 300; }
+  .intro strong { font-weight: 500; }
+  h2 { font-family: var(--serif); font-size: 1.4rem; font-weight: 500; color: var(--dark); margin: 2.5rem 0 1rem; letter-spacing: -0.01em; }
+  p { font-size: 0.95rem; color: #4A3D48; line-height: 1.8; margin-bottom: 1rem; font-weight: 300; }
+  ul { margin: 0.5rem 0 1rem 1.5rem; }
+  li { font-size: 0.95rem; color: #4A3D48; line-height: 1.8; margin-bottom: 0.4rem; font-weight: 300; }
+  .highlight-box { background: white; border: 1px solid var(--border); border-left: 3px solid var(--pink); border-radius: 0 12px 12px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+  .highlight-box p { margin: 0; font-size: 0.9rem; }
+  a { color: var(--pink); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .contact-section { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 2rem; margin-top: 3rem; }
+  .contact-section h2 { margin-top: 0; }
+  footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--muted); }
+  .footer-logo { font-family: var(--serif); font-size: 1rem; color: var(--dark); margin-bottom: 0.25rem; }
+  .footer-logo span { color: var(--pink); font-style: italic; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="/">Pookie<span>&Co</span></a>
+  <a class="back-link" href="/">← Back to home</a>
+</nav>
+
+<div class="container">
+  <p class="page-label">Legal</p>
+  <h1>Privacy Policy</h1>
+  <p class="last-updated">Last updated: May 10, 2026</p>
+
+  <p class="intro">
+    Pookie & Co is a private couples space. We built this app because we believe the most important relationship in your life deserves its own private corner — not a shared social feed, not a chat app, just <strong>the two of you</strong>. That philosophy extends to how we handle your data.
+  </p>
+
+  <div class="highlight-box">
+    <p><strong>The short version:</strong> We collect only what we need to make the app work. We never sell your data. Everything you share stays between you and your partner. We use Firebase (Google) to run the app's infrastructure.</p>
+  </div>
+
+  <h2>1. Information we collect</h2>
+  <p>When you use Pookie & Co, we collect the following information:</p>
+
+  <p><strong>Information you provide directly:</strong></p>
+  <ul>
+    <li>Your name and email address (from Google Sign-In)</li>
+    <li>Your gender and birthday (entered during onboarding)</li>
+    <li>Mood check-ins and optional notes you write</li>
+    <li>Answers to daily questions</li>
+    <li>Tasks you add or complete</li>
+    <li>Signals ("Thinking of You") you send</li>
+    <li>Reactions you give to activities</li>
+  </ul>
+
+  <p><strong>Information collected automatically:</strong></p>
+  <ul>
+    <li>Firebase Authentication UID (a unique identifier for your account)</li>
+    <li>FCM token (used to send push notifications to your device)</li>
+    <li>App open timestamps (used to calculate your couple streak)</li>
+    <li>Device type and OS version (collected by Firebase automatically)</li>
+  </ul>
+
+  <h2>2. How we use your information</h2>
+  <p>We use the information we collect solely to provide and improve the Pookie & Co experience:</p>
+  <ul>
+    <li>To link you with your partner through a shared couple ID</li>
+    <li>To sync your moods, tasks, questions, and activities in real time</li>
+    <li>To send push notifications when your partner interacts with the app</li>
+    <li>To calculate and display your couple streak</li>
+    <li>To show your partner your mood and activity in the shared feed</li>
+    <li>To improve app performance and fix bugs</li>
+  </ul>
+
+  <div class="highlight-box">
+    <p>We do not use your data for advertising. We do not build advertising profiles. We do not share your data with third parties for marketing purposes.</p>
+  </div>
+
+  <h2>3. Data sharing</h2>
+  <p>Your data is shared in two ways only:</p>
+
+  <p><strong>With your partner:</strong> The entire purpose of Pookie & Co is to share your moods, tasks, questions, reactions, and signals with your partner. Everything you submit in the app is visible to the one person linked to your couple ID.</p>
+
+  <p><strong>With our service providers:</strong> We use the following third-party services to operate the app:</p>
+  <ul>
+    <li><strong>Firebase (Google LLC)</strong> — database (Firestore), authentication, push notifications (FCM), and crash reporting. Data is stored on Google's servers. See <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>.</li>
+    <li><strong>Google Sign-In</strong> — used for authentication. We receive your name and email from your Google account.</li>
+  </ul>
+
+  <p>We do not sell, rent, or share your personal information with any other third parties.</p>
+
+  <h2>4. Data storage and security</h2>
+  <p>All app data is stored in Google Firebase's Firestore database. Data is scoped to your couple ID — only you and your partner can read or write your couple's data. We enforce this through Firestore security rules that require authentication and couple membership for all data access.</p>
+  <p>Your FCM token (used for push notifications) is stored in your user document and is only used to deliver notifications from your partner's actions.</p>
+  <p>While we take reasonable measures to protect your data, no method of transmission over the internet is 100% secure.</p>
+
+  <h2>5. Data retention</h2>
+  <p>We retain your data for as long as your account is active. If you wish to delete your account and all associated data, please contact us at <a href="mailto:hello@pookieandco.app">hello@pookieandco.app</a> and we will delete your data within 30 days.</p>
+  <p>You can also delete individual tasks and activities from within the app at any time.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>Pookie & Co is designed for adults in romantic relationships. We do not knowingly collect personal information from anyone under the age of 18. If you believe a minor has provided us with personal information, please contact us and we will delete it promptly.</p>
+
+  <h2>7. Your rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li>Access the personal data we hold about you</li>
+    <li>Request correction of inaccurate data</li>
+    <li>Request deletion of your data</li>
+    <li>Object to processing of your data</li>
+    <li>Data portability</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:hello@pookieandco.app">hello@pookieandco.app</a>.</p>
+
+  <h2>8. Push notifications</h2>
+  <p>We send push notifications to inform you of your partner's activity — mood check-ins, task completions, reactions, signals, and daily question responses. You can disable push notifications at any time through your device's notification settings. Disabling notifications will not affect your ability to use the app.</p>
+
+  <h2>9. Biometric data</h2>
+  <p>Pookie & Co offers an optional app lock feature using your device's biometric authentication (fingerprint or face recognition). Biometric data is processed entirely on your device by your operating system. We never access, store, or transmit your biometric data.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We may update this privacy policy from time to time. We will notify you of significant changes through the app or by email. The "last updated" date at the top of this page will always reflect the most recent version.</p>
+
+  <div class="contact-section">
+    <h2>Questions?</h2>
+    <p>If you have any questions about this privacy policy or how we handle your data, we'd love to hear from you.</p>
+    <p>Email us at <a href="mailto:hello@pookieandco.app">hello@pookieandco.app</a></p>
+    <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--muted);">Pookie & Co · pookieandco.app · India</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">Pookie<span>&Co</span></div>
+  <div>© 2026 Pookie & Co · <a href="/">Home</a> · <a href="/privacy">Privacy Policy</a></div>
+</footer>
+
+</body>
+</html>
